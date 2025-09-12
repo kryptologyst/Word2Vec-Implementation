@@ -1,0 +1,4 @@
+gensim
+nltk
+matplotlib
+scikit-learn
