@@ -47,3 +47,4 @@ You can run the script from the command line with the following arguments:
     ```bash
     python 0080.py --visualize 'apple' 'orange' 'banana' 'grape'
     ```
+# Word2Vec-Implementation
